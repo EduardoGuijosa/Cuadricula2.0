@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Valor de padding medio (usado para márgenes y espacios entre elementos) -->
+    <dimen name="padding_medium">16dp</dimen>
+
+    <!-- Valor de padding pequeño (usado para espacios más compactos o internos) -->
+    <dimen name="padding_small">8dp</dimen>
+</resources>
+<!--
+¿Qué es dimens.xml?
+Es un archivo de recursos que define valores de dimensiones como:
+- dp (density-independent pixels): unidades de espacio que se adaptan a diferentes tamaños de pantalla.
+- sp (scale-independent pixels): se usa para texto, adaptándose al tamaño de fuente del usuario.
+
+¿Por qué usar dimen en vez de valores directos como 16.dp?
+Ventajas:
+- Consistencia: todos los componentes usan los mismos valores.
+- Escalabilidad: puedes cambiar el valor en un solo lugar.
+- Soporte para múltiples tamaños de pantalla: puedes tener diferentes versiones de dimens.xml para tablets, pantallas grandes, etc.
+
+¿Cómo se usa en Jetpack Compose?
+En lugar de escribir directamente 16.dp, usas:
+dimensionResource(R.dimen.padding_medium)
+Esto carga el valor 16dp desde el archivo dimens.xml.
+
+!-->

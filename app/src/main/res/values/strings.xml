@@ -1,0 +1,32 @@
+<resources>
+ <!-- Nombre de la aplicación que se muestra en el dispositivo -->
+ <string name="app_name">Cuadricula2.0</string>
+
+ <!-- Nombres de los temas que se usan en las tarjetas del grid -->
+ <string name="architecture">Architecture</string>      <!-- Arquitectura -->
+ <string name="crafts">Crafts</string>                  <!-- Manualidades -->
+ <string name="business">Business</string>              <!-- Negocios -->
+ <string name="culinary">Culinary</string>              <!-- Cocina -->
+ <string name="design">Design</string>                  <!-- Diseño -->
+ <string name="fashion">Fashion</string>                <!-- Moda -->
+ <string name="film">Film</string>                      <!-- Cine -->
+ <string name="gaming">Gaming</string>                  <!-- Videojuegos -->
+ <string name="drawing">Drawing</string>                <!-- Dibujo -->
+ <string name="lifestyle">Lifestyle</string>            <!-- Estilo de vida -->
+ <string name="music">Music</string>                    <!-- Música -->
+ <string name="painting">Painting</string>              <!-- Pintura -->
+ <string name="photography">Photography</string>        <!-- Fotografía -->
+ <string name="tech">Tech</string>                      <!-- Tecnología -->
+</resources>
+<!--
+¿Qué es strings.xml?
+Es un archivo de recursos de texto que permite:
+- Centralizar todos los textos de la app.
+- Traducir fácilmente a otros idiomas.
+- Evitar textos "quemados" directamente en el código.
+
+¿Cómo se usa en Kotlin con Jetpack Compose?
+En tu código, los textos se acceden con:
+stringResource(id = topic.name)
+Donde topic.name es el ID del string, como R.string.architecture.
+!-->
